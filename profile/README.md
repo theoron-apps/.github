@@ -1,11 +1,11 @@
-<p align="center"><a href="https://theoron-apps.github.io">
+<p align="center"><a href="https://theoron.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/banner-dark.jpg">
     <img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/banner-light.jpg" width="100%" alt="Theoron — θεωρῶν, the one who contemplates. A small studio crafting native Mac apps: fast, beautiful and private.">
   </picture>
 </a></p>
 
-<p align="center"><a href="https://theoron-apps.github.io"><img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/website.svg" height="40" alt="Website: theoron-apps.github.io"></a></p>
+<p align="center"><a href="https://theoron.app"><img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/website.svg" height="40" alt="Website: theoron.app"></a></p>
 
 <p align="center">
   <a href="https://t.me/TheoronApps"><img src="https://img.shields.io/badge/Telegram-@TheoronApps-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
@@ -62,5 +62,14 @@
     <td valign="top" width="33%"><b>Crafted</b><br>Animations, sound and haptics are designed with care.</td>
   </tr>
 </table>
+
+<br>
+
+<p align="center"><a href="https://theoron.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/site-preview-dark.jpg">
+    <img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/site-preview-light.jpg" width="100%" alt="theoron.app — Native Mac apps, made with attention.">
+  </picture>
+</a></p>
 
 <p align="center"><sub>Невелика студія нативних застосунків</sub></p>

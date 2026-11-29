@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 🌐 Website
+    url: https://theoron.app
+    about: All Theoron apps, releases and support.
   - name: 💬 News and support on Telegram
     url: https://t.me/TheoronApps
     about: Questions, ideas and news about Theoron apps.
