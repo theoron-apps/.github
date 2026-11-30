@@ -2,6 +2,10 @@ name: 🐞 Bug report
 description: Something in a Theoron app doesn't work.
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! Theoron apps are in open beta, and reports like this one are what make them better.
   - type: dropdown
     id: app
     attributes:

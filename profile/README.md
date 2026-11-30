@@ -12,6 +12,9 @@
   <a href="https://github.com/theoron-apps/discussions"><img src="https://img.shields.io/badge/Discussions-join-3f7561?style=flat-square&logo=github&logoColor=white" alt="Discussions"></a>
 </p>
 
+> [!NOTE]
+> **All Theoron apps are in open beta.** They are free and growing fast, but they are provided “as is”, without warranty of any kind, and the developer is not liable for any problems that may arise from their use. Spotted a bug? Report it in the app's Issues — it's the best way to help the apps grow.
+
 <br>
 
 <table>
