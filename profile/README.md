@@ -13,7 +13,7 @@
 </p>
 
 > [!NOTE]
-> **All Theoron apps are in open beta.** They are free and growing fast, but they are provided “as is”, without warranty of any kind, and the developer is not liable for any problems that may arise from their use. Spotted a bug? Report it in the app's Issues — it's the best way to help the apps grow.
+> **All Theoron apps are in open beta.** They are free and improving with every release, but they are provided “as is”, without warranty of any kind, and the studio is not liable for any problems that may arise from their use. Spotted a bug? Report it in the app's Issues — it's the best way to make the next version better.
 
 <br>
 
@@ -24,19 +24,19 @@
       <br>
       <a href="https://github.com/theoron-apps/NotchIsland"><img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/notchisland-icon.png" width="96" alt="NotchIsland icon"></a>
       <h3>NotchIsland</h3>
-      <p>Dynamic Island for MacBooks with a notch: music with a live equalizer, notifications, a timer, a file shelf and stats.</p>
+      <p>Dynamic Island for MacBooks with a notch: music with a live equalizer, notifications, a timer, a file shelf, stats and your AI coding agents.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <br>
       <a href="https://github.com/theoron-apps/Outputs"><img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/outputs-icon.png" width="96" alt="Outputs icon"></a>
       <h3>Outputs</h3>
-      <p>Your Mac's sound on several headphones and speakers at once, each with its own volume, delay and EQ.</p>
+      <p>Your Mac's sound on several outputs at once: headphones, speakers, AirPlay and HDMI, each with its own volume, delay and EQ.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <br>
       <a href="https://github.com/theoron-apps/Conversio"><img src="https://raw.githubusercontent.com/theoron-apps/.github/main/profile/assets/conversio-icon.png" width="96" alt="Conversio icon"></a>
       <h3>Conversio</h3>
-      <p>Windows games from Steam on Apple Silicon Macs, free: one-click Wine and Steam, DirectX 12 through D3DMetal.</p>
+      <p>Windows games from Steam on Apple silicon Macs: one-click Wine and Steam, DirectX 12 through D3DMetal.</p>
     </td>
   </tr>
   </tbody>
@@ -58,9 +58,11 @@
   </tbody>
 </table>
 
+<p align="center"><b>Coming soon:</b> <a href="https://theoron.app/en/skia">Skia</a> hides the menu bar icons you rarely need behind a small dot.</p>
+
 <table>
   <tr>
-    <td valign="top" width="33%"><b>Native</b><br>Built with Apple's own frameworks, no heavy dependencies.</td>
+    <td valign="top" width="33%"><b>Native</b><br>Native Mac interfaces built with Apple's own frameworks, no web wrappers.</td>
     <td valign="top" width="33%"><b>Private</b><br>No analytics; your data stays on your device.</td>
     <td valign="top" width="33%"><b>Crafted</b><br>Animations, sound and haptics are designed with care.</td>
   </tr>
@@ -75,4 +77,4 @@
   </picture>
 </a></p>
 
-<p align="center"><sub>Невелика студія нативних застосунків</sub></p>
+<p align="center"><sub>A small studio crafting native Mac apps</sub></p>
