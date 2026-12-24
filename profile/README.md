@@ -13,7 +13,7 @@
 </p>
 
 > [!NOTE]
-> **All Theoron apps are in open beta.** They are free and improving with every release, but they are provided “as is”, without warranty of any kind, and the studio is not liable for any problems that may arise from their use. Spotted a bug? Report it in the app's Issues — it's the best way to make the next version better.
+> **All Theoron apps are in open beta.** They are free and improving with every release, but they are provided “as is”, without warranty of any kind, and the developer is not liable for any problems that may arise from their use. Spotted a bug? Report it in the app's Issues — it's the best way to make the next version better.
 
 <br>
 
